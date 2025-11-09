@@ -1,0 +1,130 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background: #f4f9f3;
+  margin: 0;
+  color: #173b1a;
+  line-height: 1.8;
+}
+
+.app {
+  padding-bottom: 4rem;
+}
+
+/* 🌾 HERO */
+.hero {
+  background: linear-gradient(145deg, #e8f5e9, #d0f0c2);
+  padding: 4rem 1rem 5rem;
+  text-align: center;
+}
+.hero-logo {
+  width: 220px;
+  border-radius: 50%;
+  transition: transform 0.4s ease;
+}
+.hero-logo:hover {
+  transform: scale(1.1);
+}
+.hero h1 {
+  margin: 1rem 0 0.3rem;
+  font-size: 3rem;
+  color: #1b5e20;
+}
+.tagline {
+  font-size: 1.3rem;
+  color: #2e7d32;
+  margin-bottom: 0.5rem;
+}
+.subtitle {
+  font-size: 1.1rem;
+  color: #33691e;
+  margin-bottom: 2rem;
+}
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.btn {
+  padding: 0.9rem 1.7rem;
+  border-radius: 999px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.btn.primary {
+  background: #2e7d32;
+  color: #fff;
+}
+.btn.outline {
+  background: #fff;
+  border: 2px solid #2e7d32;
+  color: #2e7d32;
+}
+.btn.tertiary {
+  background: #dcedc8;
+  color: #1b5e20;
+}
+.btn.card-btn {
+  background: #f9fff9;
+  color: #1b5e20;
+  border: 2px dashed #2e7d32;
+}
+.btn:hover {
+  transform: scale(1.08);
+}
+
+/* 🪟 MODAL */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  animation: fadeIn 0.4s ease forwards;
+  z-index: 9999;
+}
+.modal-content {
+  background: #fff;
+  border-radius: 12px;
+  padding: 1rem;
+  max-width: 90%;
+  max-height: 90%;
+  text-align: center;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+.visiting-card {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+.modal-actions {
+  margin-top: 1rem;
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+.btn.download-btn {
+  background: #1b5e20;
+  color: white;
+}
+.btn.close-btn {
+  background: #f9fff9;
+  border: 2px solid #1b5e20;
+  color: #1b5e20;
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+/* 🌱 Sections, Cards, and Grid styling (unchanged from final) */
+.about, .collapsible, .white-box, .owner-card, .card, .team-grid, .member {
+  transition: all 0.3s ease;
+}
